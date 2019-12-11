@@ -11,7 +11,7 @@
 * Go to Custom Policy, click Select
 
 Write a Policy Name, (snapshot-policy), and paste the content of the following gist.
-https://raw.githubusercontent.com/khihouston/AWS_Lambda/master/iam/iam_role.json
+https://raw.githubusercontent.com/ahpegasus/AWS_Lambda/master/iam/iam_role.json
 
 > What we’ve just done is allowing this role to Create/Delete Snapshots, Create tags and modify snapshots attributes. Also we have allowed permissions to Describe EC2 instances and view logs in Cloudwatch
 
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/khihouston/AWS_Lambda/master/iam/iam_role.json
 * Click Next and Create Function
 
 Use the code below in link to make your function
-https://raw.githubusercontent.com/khihouston/AWS_Lambda/master/lambdafunctions/Automating%20Backups%20using%20AWS%20Lambda/backupvolume.py
+https://raw.githubusercontent.com/ahpegasus/AWS_Lambda/master/lambdafunctions/Automating%20Backups%20using%20AWS%20Lambda/backupvolume.py
 
 
 
@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/khihouston/AWS_Lambda/master/lambdafunctions/A
 Using the same steps as before, create the function (ebs-backup-prune)
 
 Use the following code:
-https://raw.githubusercontent.com/khihouston/AWS_Lambda/master/lambdafunctions/Automating%20Backups%20using%20AWS%20Lambda/prunevolume.py
+https://raw.githubusercontent.com/ahpegasus/AWS_Lambda/master/lambdafunctions/Automating%20Backups%20using%20AWS%20Lambda/prunevolume.py
 
 
 > So, you now have 2 working functions that will backup ebs volumes into snapshots and remove those when “DeleteOn” specifies. Now is time to automate using the Event sources feature from Lambda.
